@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="kz.rs.cards.test">
+<uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+<application android:label="RS Cards Test" android:allowBackup="false"/>
+<instrumentation android:name="kz.rs.cards.Probe" android:targetPackage="kz.rs.cards"/>
+</manifest>
